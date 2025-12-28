@@ -1,0 +1,101 @@
+bundle,support,avg_rule_lift
+bath tissues - toilet tissue + paper towels - paper towels & holders,0.01324083236374049,3.9223151428935803
+baked bread/buns/rolls - hamburger buns + baked bread/buns/rolls - mainstream white bread,0.011823595721467692,3.82229668740039
+beef - primal + cheese - shredded cheese,0.012943611379939034,3.7482374753088523
+cheese - shredded cheese + milk by-products - sour creams,0.01449133528339296,3.7338466544878055
+bag snacks - tortilla/nacho chips + cheese - shredded cheese,0.013824400392911641,3.6993316005123287
+baked bread/buns/rolls - mainstream white bread + bath tissues - toilet tissue,0.012073696305398186,3.6900149747675255
+bag snacks - potato chips + cheese - shredded cheese,0.012519527781100371,3.677467358749217
+cheese - shredded cheese + soft drinks - soft drinks 12/18&15pk can car,0.015988314140832002,3.6646949054295135
+baked bread/buns/rolls - mainstream white bread + cheese - shredded cheese,0.018424076349546376,3.622120908361786
+baked bread/buns/rolls - mainstream white bread + cold cereal - kids cereal,0.015662095987879182,3.469547904905633
+cheese - shredded cheese + tropical fruit - bananas,0.019004019732573606,3.4581500571382255
+baked bread/buns/rolls - mainstream white bread + eggs - eggs - large,0.011834469659899453,3.4488660614165334
+baked bread/buns/rolls - mainstream white bread + cheese - iws single cheese,0.015306880665775003,3.4406330788241095
+baked bread/buns/rolls - mainstream white bread + baked sweet goods - snack cake - multi pack,0.014792180913338336,3.4315633027934433
+baked bread/buns/rolls - mainstream white bread + refrgratd juices/drnks - dairy case 100% pure juice - o,0.012573897473259174,3.424610936101888
+baked bread/buns/rolls - mainstream white bread + beef - primal,0.011867091475194734,3.4213644725277774
+bag snacks - tortilla/nacho chips + baked bread/buns/rolls - mainstream white bread,0.011856217536762973,3.4073913654430563
+baked bread/buns/rolls - mainstream white bread + tropical fruit - bananas,0.022954884029446624,3.393110428937146
+baked bread/buns/rolls - mainstream white bread + soup - condensed soup,0.0119504583365049,3.387952928611876
+baked bread/buns/rolls - mainstream white bread + soft drinks - sft drnk 2 liter btl carb incl,0.016622627216018038,3.374950227056196
+baked bread/buns/rolls - mainstream white bread + soft drinks - soft drinks 12/18&15pk can car,0.022251702677526106,3.357275848997651
+bag snacks - potato chips + baked bread/buns/rolls - mainstream white bread,0.018572686841447104,3.3519151804666594
+cold cereal - kids cereal + tropical fruit - bananas,0.012918238856931592,3.2880988567133818
+cold cereal - all family cereal + tropical fruit - bananas,0.013799027869904201,3.27411603268868
+eggs - eggs - large + tropical fruit - bananas,0.013929515131085328,3.2491898856282435
+refrgratd juices/drnks - dairy case 100% pure juice - o + tropical fruit - bananas,0.019438977269844032,3.2434681132557457
+soup - condensed soup + tropical fruit - bananas,0.012831247349477506,3.2301604782443465
+beef - primal + tropical fruit - bananas,0.012265802551025957,3.2216882967394875
+berries - strawberries + tropical fruit - bananas,0.01179097390617241,3.220045593160924
+baked bread/buns/rolls - mainstream wheat/multigrain br + tropical fruit - bananas,0.01595931697168064,3.2142504838853863
+tropical fruit - bananas + yogurt - yogurt not multi-packs,0.017546911982717687,3.2118751368452285
+bag snacks - potato chips + tropical fruit - bananas,0.013737408885457558,3.201468263436735
+soft drinks - soft drinks 12/18&15pk can car + tropical fruit - bananas,0.019152630224474335,3.1747101947545224
+fluid milk products - fluid milk white only + pasta sauce - mainstream,0.01595569232553672,2.6704093858670443
+dry noodles/pasta - spaghetti dry + fluid milk products - fluid milk white only,0.012265802551025957,2.6479409228186492
+baked bread/buns/rolls - mainstream white bread + fluid milk products - fluid milk white only + tropical fruit - bananas,0.01522713845060876,2.616404317829167
+baked bread/buns/rolls - mainstream white bread + cheese - shredded cheese + fluid milk products - fluid milk white only,0.012519527781100371,2.583322520755541
+cheese - shredded cheese + fluid milk products - fluid milk white only + tropical fruit - bananas,0.012947236026082954,2.558631707101517
+baked bread/buns/rolls - mainstream white bread + fluid milk products - fluid milk white only + soft drinks - soft drinks 12/18&15pk can car,0.013817151100623802,2.525338648729934
+baked bread/buns/rolls - mainstream white bread + fluid milk products - fluid milk white only,0.05092265367593489,2.521587216655619
+fluid milk products - fluid milk white only + soft drinks - soft drinks 12/18&15pk can car + tropical fruit - bananas,0.01213531528984483,2.5056202184899896
+fluid milk products - fluid milk white only + tropical fruit - bananas,0.05669309033705584,2.493127508780382
+fluid milk products - fluid milk white only + refrgratd juices/drnks - dairy case 100% pure juice - o + tropical fruit - bananas,0.013342322455770255,2.493127508780382
+baked bread/buns/rolls - hamburger buns + fluid milk products - fluid milk white only,0.01690897426138773,2.4608148182797582
+cheese - shredded cheese + fluid milk products - fluid milk white only,0.0374860904204227,2.4540852764190215
+baked bread/buns/rolls - hot dog buns + fluid milk products - fluid milk white only,0.01378815393147244,2.4512567140024175
+bath tissues - toilet tissue + fluid milk products - fluid milk white only,0.022005226739739533,2.4279117831637422
+fluid milk products - fluid milk white only + paper towels - paper towels & holders,0.017376553613953436,2.4279117831637422
+fluid milk products - fluid milk white only + milk by-products - sour creams,0.01506765402027627,2.4093936580682493
+fluid milk products - fluid milk white only + yogurt - yogurt not multi-packs,0.02426700593354574,2.4015678214334435
+cold cereal - kids cereal + fluid milk products - fluid milk white only,0.0304687754857932,2.3986183918454747
+fluid milk products - fluid milk white only + soft drinks - soft drinks 12/18&15pk can car,0.038240016818358105,2.389033314300844
+bag snacks - potato chips + fluid milk products - fluid milk white only,0.027072482048939972,2.3885547229888604
+fluid milk products - fluid milk white only + refrgratd juices/drnks - dairy case 100% pure juice - o,0.034579124212998705,2.3880739408303606
+baked bread/buns/rolls - mainstream wheat/multigrain br + fluid milk products - fluid milk white only,0.026583154819510745,2.3870494339846924
+berries - strawberries + fluid milk products - fluid milk white only,0.012758754426599104,2.3870374323555748
+dinner mxs:dry - macaroni & cheese dnrs + fluid milk products - fluid milk white only,0.01578895860291639,2.386232978840486
+baked sweet goods - snack cake - multi pack + fluid milk products - fluid milk white only,0.020337889513536243,2.385037695861099
+cheese - iws single cheese + fluid milk products - fluid milk white only,0.022552548307471484,2.3843187904438783
+cold cereal - adult cereal + fluid milk products - fluid milk white only,0.017684648536186655,2.3827275633838467
+beef - lean + fluid milk products - fluid milk white only,0.01430647833005303,2.3798589464194313
+cold cereal - all family cereal + fluid milk products - fluid milk white only,0.02410389685706933,2.3793301792147443
+fluid milk products - fluid milk white only + potatoes - potatoes russet (bulk&bag),0.017673774597754894,2.376158730925148
+fluid milk products - fluid milk white only + margarines - margarine: tubs and bowls,0.01817397576561588,2.3760323127601253
+fluid milk products - fluid milk white only + soup - condensed soup,0.021363664372265657,2.372567889495748
+fluid milk products - fluid milk white only + soft drinks - sft drnk 2 liter btl carb incl,0.02901891702822512,2.3675206791048593
+eggs - eggs - large + fluid milk products - fluid milk white only,0.027391450909604948,2.3675206791048593
+beef - primal + fluid milk products - fluid milk white only,0.02193273381686113,2.3675206791048593
+bag snacks - tortilla/nacho chips + fluid milk products - fluid milk white only,0.02066048302034514,2.3675206791048593
+eggs - eggs - x-large + fluid milk products - fluid milk white only,0.02008416428346183,2.3675206791048593
+fluid milk products - chocolate milk + fluid milk products - fluid milk white only,0.01994280308384894,2.3675206791048593
+fluid milk products - fluid milk white only + sald drsng/sndwch sprd - pourable salad dressings,0.016256537955482098,2.3675206791048593
+fluid milk products - fluid milk white only + milk by-products - cottage cheese,0.015480863680683174,2.3675206791048593
+beef - choice beef + fluid milk products - fluid milk white only,0.015368499650221646,2.3675206791048593
+fluid milk products - fluid milk white only + sugars/sweetners - sugar,0.015169144112306037,2.3675206791048593
+fluid milk products - fluid milk white only + frozen pizza - snacks/appetizers,0.015006035035829627,2.3675206791048593
+cheese - cream cheese + fluid milk products - fluid milk white only,0.014828427374777537,2.3675206791048593
+fluid milk products - fluid milk white only + ice cream/milk/sherbts - premium,0.014629071836861926,2.3675206791048593
+beers/ales - beeralemalt liquors + fluid milk products - fluid milk white only,0.014560203560127443,2.3675206791048593
+fluid milk products - fluid milk white only + frzn vegetable/veg dsh - frzn bagged vegetables - plain,0.013472809716951382,2.3675206791048593
+fluid milk products - fluid milk white only + vegetables - shelf stable - beans green: fs/whl/cut,0.01342568931708042,2.3675206791048593
+deli meats - meat: turkey bulk + fluid milk products - fluid milk white only,0.013371319624921617,2.3675206791048593
+fluid milk products - fluid milk white only + pnt btr/jelly/jams - peanut butter,0.013356821040345936,2.3675206791048593
+fluid milk products - fluid milk white only + seafood - shelf stable - tuna,0.013081347933408,2.3675206791048593
+cheese - natural cheese exact wt chunks + fluid milk products - fluid milk white only,0.01305235076425664,2.3675206791048593
+candy - checklane - candy bars (singles)(including + fluid milk products - fluid milk white only,0.012722507965159901,2.3675206791048593
+deli meats - meat:ham bulk + fluid milk products - fluid milk white only,0.012421662335214525,2.3675206791048593
+fluid milk products - fluid milk white only + yogurt - yogurt multi-packs,0.012389040519919244,2.3675206791048593
+fluid milk products - fluid milk white only + vegetables - shelf stable - corn,0.01235279405848004,2.3675206791048593
+baked sweet goods - sweet goods - full size + fluid milk products - fluid milk white only,0.01234192012004828,2.3675206791048593
+crackers/misc bkd fd - cheese crackers (cheez-its/gol + fluid milk products - fluid milk white only,0.01233829547390436,2.3675206791048593
+fluid milk products - fluid milk white only + meat - shelf stable - pasta: canned,0.012091819536117786,2.3675206791048593
+fluid milk products - fluid milk white only + soup - rts soup: chunky/homestyle et,0.012062822366966425,2.3675206791048593
+carrots - carrots mini peeled + fluid milk products - fluid milk white only,0.011932335105785298,2.3675206791048593
+fluid milk products - fluid milk white only + frzn meat/meat dinners - ss economy entrees/dinners all,0.011914211875065696,2.3675206791048593
+fluid milk products - fluid milk white only + sald drsng/sndwch sprd - semi-solid salad dressing may,0.011906962582777856,2.3675206791048593
+fluid milk products - fluid milk white only + laundry detergents - liquid laundry detergents,0.011888839352058256,2.3675206791048593
+fluid milk products - fluid milk white only + vegetables salad - head lettuce,0.011885214705914336,2.3675206791048593
+bag snacks - tortilla/nacho chips + soft drinks - soft drinks 12/18&15pk can car,0.01214256458213267,1.9219883270216898
+bag snacks - potato chips + soft drinks - soft drinks 12/18&15pk can car,0.016437770262678106,1.8782598434954676

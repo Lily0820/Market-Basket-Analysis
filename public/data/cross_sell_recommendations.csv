@@ -1,0 +1,21 @@
+antecedent_str,consequent_str,support,confidence,lift
+dry noodles/pasta - spaghetti dry,pasta sauce - mainstream,0.01051872310965642,0.4416374980977021,14.565801280654743
+pasta sauce - mainstream,dry noodles/pasta - spaghetti dry,0.01051872310965642,0.3469216975493126,14.565801280654743
+baked bread/buns/rolls - hot dog buns,baked bread/buns/rolls - hamburger buns,0.010348364740892171,0.3545702930948833,9.568819680294851
+paper towels - paper towels & holders,bath tissues - toilet tissue,0.01324083236374049,0.3605052797789401,7.561155628168771
+milk by-products - sour creams,cheese - shredded cheese,0.01449133528339296,0.45509391007398975,5.968596869956406
+pasta sauce - mainstream,cheese - shredded cheese,0.01069270612456459,0.3526598924088464,4.625165671077402
+"fluid milk products - fluid milk white only, yogurt - yogurt not multi-packs",tropical fruit - bananas,0.011294397384455342,0.4654219566840926,4.2373625782139595
+"bag snacks - potato chips, fluid milk products - fluid milk white only",baked bread/buns/rolls - mainstream white bread,0.010989927108366045,0.4059445708930245,4.176448453128939
+berries - strawberries,tropical fruit - bananas,0.01179097390617241,0.4443989071038251,4.045961458666377
+"cold cereal - kids cereal, fluid milk products - fluid milk white only",baked bread/buns/rolls - mainstream white bread,0.011787349260028489,0.38686652391149173,3.9801692428183753
+dinner mxs:dry - macaroni & cheese dnrs,baked bread/buns/rolls - mainstream white bread,0.010656459663125388,0.3865369445174862,3.9767784563687636
+baked sweet goods - snack cake - multi pack,baked bread/buns/rolls - mainstream white bread,0.014792180913338336,0.376545488097435,3.8739841201414547
+cheese - iws single cheese,baked bread/buns/rolls - mainstream white bread,0.015306880665775003,0.3705361059928051,3.8121582542604795
+"fluid milk products - fluid milk white only, soft drinks - soft drinks 12/18&15pk can car",baked bread/buns/rolls - mainstream white bread,0.013817151100623802,0.3613270142180095,3.7174130603219133
+cold cereal - adult cereal,tropical fruit - bananas,0.011189282646281657,0.40368772067477443,3.675312727097741
+"baked bread/buns/rolls - mainstream wheat/multigrain br, fluid milk products - fluid milk white only",tropical fruit - bananas,0.010442605540634095,0.3928279247341151,3.5764413862314055
+"fluid milk products - fluid milk white only, refrgratd juices/drnks - dairy case 100% pure juice - o",tropical fruit - bananas,0.013342322455770255,0.3858490566037736,3.512903355356186
+cold cereal - kids cereal,baked bread/buns/rolls - mainstream white bread,0.015662095987879182,0.3363431151241535,3.460373123824865
+yogurt - yogurt not multi-packs,tropical fruit - bananas,0.017546911982717687,0.3800141298375069,3.4597801625825806
+"cheese - shredded cheese, fluid milk products - fluid milk white only",baked bread/buns/rolls - mainstream white bread,0.012519527781100371,0.3339779539740863,3.43603981742082

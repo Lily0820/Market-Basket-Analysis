@@ -1,0 +1,101 @@
+antecedent,consequent,support,confidence,lift,suggested_discount_pct,promo_type
+dry noodles/pasta - spaghetti dry,pasta sauce - mainstream,0.01051872310965642,0.4416374980977021,14.565801280654743,20,discount_on_consequent
+pasta sauce - mainstream,dry noodles/pasta - spaghetti dry,0.01051872310965642,0.3469216975493126,14.565801280654743,25,discount_on_consequent
+baked bread/buns/rolls - hot dog buns,baked bread/buns/rolls - hamburger buns,0.010348364740892171,0.3545702930948833,9.568819680294851,25,discount_on_consequent
+paper towels - paper towels & holders,bath tissues - toilet tissue,0.01324083236374049,0.3605052797789401,7.561155628168771,25,discount_on_consequent
+milk by-products - sour creams,cheese - shredded cheese,0.01449133528339296,0.45509391007398975,5.968596869956406,20,discount_on_consequent
+pasta sauce - mainstream,cheese - shredded cheese,0.01069270612456459,0.3526598924088464,4.625165671077402,25,discount_on_consequent
+"fluid milk products - fluid milk white only, yogurt - yogurt not multi-packs",tropical fruit - bananas,0.011294397384455342,0.4654219566840926,4.2373625782139595,20,discount_on_consequent
+"bag snacks - potato chips, fluid milk products - fluid milk white only",baked bread/buns/rolls - mainstream white bread,0.010989927108366045,0.4059445708930245,4.176448453128939,20,discount_on_consequent
+berries - strawberries,tropical fruit - bananas,0.01179097390617241,0.4443989071038251,4.045961458666377,20,discount_on_consequent
+"cold cereal - kids cereal, fluid milk products - fluid milk white only",baked bread/buns/rolls - mainstream white bread,0.011787349260028489,0.38686652391149173,3.9801692428183753,25,discount_on_consequent
+dinner mxs:dry - macaroni & cheese dnrs,baked bread/buns/rolls - mainstream white bread,0.010656459663125388,0.3865369445174862,3.9767784563687636,25,discount_on_consequent
+baked sweet goods - snack cake - multi pack,baked bread/buns/rolls - mainstream white bread,0.014792180913338336,0.376545488097435,3.8739841201414547,25,discount_on_consequent
+cheese - iws single cheese,baked bread/buns/rolls - mainstream white bread,0.015306880665775003,0.3705361059928051,3.8121582542604795,25,discount_on_consequent
+"fluid milk products - fluid milk white only, soft drinks - soft drinks 12/18&15pk can car",baked bread/buns/rolls - mainstream white bread,0.013817151100623802,0.3613270142180095,3.7174130603219133,25,discount_on_consequent
+cold cereal - adult cereal,tropical fruit - bananas,0.011189282646281657,0.40368772067477443,3.675312727097741,20,discount_on_consequent
+"baked bread/buns/rolls - mainstream wheat/multigrain br, fluid milk products - fluid milk white only",tropical fruit - bananas,0.010442605540634095,0.3928279247341151,3.5764413862314055,25,discount_on_consequent
+"fluid milk products - fluid milk white only, refrgratd juices/drnks - dairy case 100% pure juice - o",tropical fruit - bananas,0.013342322455770255,0.3858490566037736,3.512903355356186,25,discount_on_consequent
+cold cereal - kids cereal,baked bread/buns/rolls - mainstream white bread,0.015662095987879182,0.3363431151241535,3.460373123824865,25,discount_on_consequent
+yogurt - yogurt not multi-packs,tropical fruit - bananas,0.017546911982717687,0.3800141298375069,3.4597801625825806,25,discount_on_consequent
+"cheese - shredded cheese, fluid milk products - fluid milk white only",baked bread/buns/rolls - mainstream white bread,0.012519527781100371,0.3339779539740863,3.43603981742082,25,discount_on_consequent
+beef - lean,baked bread/buns/rolls - mainstream white bread,0.010406359079194894,0.3332559489262914,3.4286116681580254,25,discount_on_consequent
+"baked bread/buns/rolls - mainstream white bread, cold cereal - kids cereal",fluid milk products - fluid milk white only,0.011787349260028489,0.7526035639898172,3.3866423856725927,13,discount_on_consequent
+cold cereal - all family cereal,tropical fruit - bananas,0.013799027869904201,0.3715959004392387,3.3831376885549655,25,discount_on_consequent
+baked bread/buns/rolls - hamburger buns,baked bread/buns/rolls - mainstream white bread,0.011823595721467692,0.31908441748997357,3.2828117861310906,25,discount_on_consequent
+"cheese - shredded cheese, fluid milk products - fluid milk white only",tropical fruit - bananas,0.012947236026082954,0.34538773931541294,3.1445295189251876,25,discount_on_consequent
+potatoes - potatoes russet (bulk&bag),baked bread/buns/rolls - mainstream white bread,0.010554969571095621,0.3023255813953488,3.110393135649664,25,discount_on_consequent
+margarines - margarine: tubs and bowls,baked bread/buns/rolls - mainstream white bread,0.010069266987810315,0.30126884285869215,3.0995211734577017,25,discount_on_consequent
+"refrgratd juices/drnks - dairy case 100% pure juice - o, tropical fruit - bananas",fluid milk products - fluid milk white only,0.013342322455770255,0.6863695692709304,3.088595891316061,13,discount_on_consequent
+"cheese - shredded cheese, tropical fruit - bananas",fluid milk products - fluid milk white only,0.012947236026082954,0.6812893381651727,3.0657353485084213,13,discount_on_consequent
+"baked bread/buns/rolls - mainstream white bread, cheese - shredded cheese",fluid milk products - fluid milk white only,0.012519527781100371,0.6795199685225262,3.0577733582728954,13,discount_on_consequent
+refrgratd juices/drnks - dairy case 100% pure juice - o,tropical fruit - bananas,0.019438977269844032,0.3306411837237978,3.010271772972143,25,discount_on_consequent
+"baked bread/buns/rolls - mainstream white bread, tropical fruit - bananas",fluid milk products - fluid milk white only,0.01522713845060876,0.6633507026685616,2.9850132443080537,13,discount_on_consequent
+fluid milk products - chocolate milk,fluid milk products - fluid milk white only,0.01994280308384894,0.6543767840152236,2.944631488585484,13,discount_on_consequent
+"baked bread/buns/rolls - mainstream wheat/multigrain br, tropical fruit - bananas",fluid milk products - fluid milk white only,0.010442605540634095,0.654326595503066,2.944405645192389,13,discount_on_consequent
+cold cereal - kids cereal,fluid milk products - fluid milk white only,0.0304687754857932,0.6543161827664047,2.944358788896438,8,discount_on_consequent
+cold cereal - all family cereal,fluid milk products - fluid milk white only,0.02410389685706933,0.6490971205466082,2.920873519662097,8,discount_on_consequent
+"tropical fruit - bananas, yogurt - yogurt not multi-packs",fluid milk products - fluid milk white only,0.011294397384455342,0.643668663499277,2.896445994195923,13,discount_on_consequent
+"fluid milk products - fluid milk white only, soft drinks - soft drinks 12/18&15pk can car",tropical fruit - bananas,0.01213531528984483,0.3173459715639811,2.889227559938461,25,discount_on_consequent
+cold cereal - adult cereal,fluid milk products - fluid milk white only,0.017684648536186655,0.6380279848306525,2.8710634922026403,13,discount_on_consequent
+baked bread/buns/rolls - mainstream wheat/multigrain br,tropical fruit - bananas,0.01595931697168064,0.313872255489022,2.8576016465238023,25,discount_on_consequent
+"soft drinks - soft drinks 12/18&15pk can car, tropical fruit - bananas",fluid milk products - fluid milk white only,0.01213531528984483,0.6336109008327026,2.8511870464823597,13,discount_on_consequent
+soup - condensed soup,tropical fruit - bananas,0.012831247349477506,0.3077190542420028,2.8015807727212456,25,discount_on_consequent
+"baked bread/buns/rolls - mainstream white bread, soft drinks - soft drinks 12/18&15pk can car",fluid milk products - fluid milk white only,0.013817151100623802,0.6209480371395993,2.794205399093246,13,discount_on_consequent
+"bag snacks - potato chips, baked bread/buns/rolls - mainstream white bread",fluid milk products - fluid milk white only,0.010989927108366045,0.5917252146760343,2.6627055578495584,15,discount_on_consequent
+refrgratd juices/drnks - dairy case 100% pure juice - o,fluid milk products - fluid milk white only,0.034579124212998705,0.5881627620221949,2.6466748695407163,10,discount_on_consequent
+eggs - eggs - x-large,fluid milk products - fluid milk white only,0.02008416428346183,0.5832631578947368,2.6246271304586695,10,discount_on_consequent
+frzn breakfast foods - waffles/pancakes/french toast,fluid milk products - fluid milk white only,0.010413608371482735,0.5790004030632809,2.605445150884448,15,discount_on_consequent
+yogurt - yogurt multi-packs,fluid milk products - fluid milk white only,0.012389040519919244,0.5760997808865667,2.592392634953743,15,discount_on_consequent
+convenient brkfst/whlsm snacks - toaster pastries,fluid milk products - fluid milk white only,0.01070358006299635,0.5756335282651072,2.5902945437862037,15,discount_on_consequent
+fruit - shelf stable - fruit bowl and cups,fluid milk products - fluid milk white only,0.010812319447313956,0.5727726574500769,2.5774209050928762,15,discount_on_consequent
+dinner mxs:dry - macaroni & cheese dnrs,fluid milk products - fluid milk white only,0.01578895860291639,0.5727057586116223,2.577119866866773,15,discount_on_consequent
+eggs - eggs - large,fluid milk products - fluid milk white only,0.027391450909604948,0.5715474209650582,2.5719074608159995,10,discount_on_consequent
+meat - shelf stable - pasta: canned,fluid milk products - fluid milk white only,0.012091819536117786,0.5690890481064483,2.560845023536779,15,discount_on_consequent
+pnt btr/jelly/jams - peanut butter,fluid milk products - fluid milk white only,0.013356821040345936,0.5667486927099354,2.5503136532874144,15,discount_on_consequent
+vegetables - shelf stable - corn,fluid milk products - fluid milk white only,0.01235279405848004,0.5556823740420676,2.5005163022686667,15,discount_on_consequent
+refrgratd dough products - refrigerated biscuits regular,fluid milk products - fluid milk white only,0.011385013538053348,0.5544571932921447,2.495003108794267,15,discount_on_consequent
+cheese - iws single cheese,fluid milk products - fluid milk white only,0.022552548307471484,0.545933140300079,2.456645704522076,10,discount_on_consequent
+margarines - margarine: tubs and bowls,fluid milk products - fluid milk white only,0.01817397576561588,0.5437588114087409,2.4468614372980935,15,discount_on_consequent
+vegetables - shelf stable - beans green: fs/whl/cut,fluid milk products - fluid milk white only,0.01342568931708042,0.5420752231816186,2.4392854550375724,15,discount_on_consequent
+milk by-products - cottage cheese,fluid milk products - fluid milk white only,0.015480863680683174,0.5381804435483871,2.4217593278440868,15,discount_on_consequent
+seafood - shelf stable - tuna,fluid milk products - fluid milk white only,0.013081347933408,0.5372134563858291,2.4174079802451476,15,discount_on_consequent
+carrots - carrots mini peeled,fluid milk products - fluid milk white only,0.011932335105785298,0.532255456750202,2.3950974670911185,15,discount_on_consequent
+crackers/misc bkd fd - cheese crackers (cheez-its/gol,fluid milk products - fluid milk white only,0.01233829547390436,0.5293934681181959,2.3822187983307934,15,discount_on_consequent
+pasta sauce - mainstream,fluid milk products - fluid milk white only,0.01595569232553672,0.526240286909743,2.3680297914735293,15,discount_on_consequent
+yogurt - yogurt not multi-packs,fluid milk products - fluid milk white only,0.02426700593354574,0.5255514561582542,2.364930120503092,10,discount_on_consequent
+baked bread/buns/rolls - mainstream white bread,fluid milk products - fluid milk white only,0.05092265367593489,0.5239036396181385,2.3575151073333647,10,discount_on_consequent
+baked bread/buns/rolls - mainstream wheat/multigrain br,fluid milk products - fluid milk white only,0.026583154819510745,0.5228115198175078,2.352600675108994,10,discount_on_consequent
+lunchmeat - ham,fluid milk products - fluid milk white only,0.010837691970321398,0.5218150087260035,2.3481164727191057,15,discount_on_consequent
+condiments/sauces - catsup,fluid milk products - fluid milk white only,0.010689081478420669,0.5188247712878254,2.3346606968818606,15,discount_on_consequent
+baked sweet goods - snack cake - multi pack,fluid milk products - fluid milk white only,0.020337889513536243,0.5177154456541798,2.329668840092742,10,discount_on_consequent
+tropical fruit - bananas,fluid milk products - fluid milk white only,0.05669309033705584,0.5161535161535161,2.322640310195358,10,discount_on_consequent
+dry noodles/pasta - spaghetti dry,fluid milk products - fluid milk white only,0.012265802551025957,0.5149901080505251,2.3174050875868755,15,discount_on_consequent
+canned juices - aseptic pack juice and drinks,fluid milk products - fluid milk white only,0.010797820862738275,0.5145077720207254,2.3152346226557805,15,discount_on_consequent
+deli meats - meat:ham bulk,fluid milk products - fluid milk white only,0.012421662335214525,0.5137160845450457,2.311672106492385,15,discount_on_consequent
+cheese - natural cheese exact wt chunks,fluid milk products - fluid milk white only,0.01305235076425664,0.513328581610834,2.3099283812107547,15,discount_on_consequent
+soup - condensed soup,fluid milk products - fluid milk white only,0.021363664372265657,0.5123435326842838,2.3054957574414345,10,discount_on_consequent
+crackers/misc bkd fd - soup crackers (saltine/oyster),fluid milk products - fluid milk white only,0.010899310954768041,0.5093157181571816,2.291870888381449,15,discount_on_consequent
+potatoes - potatoes russet (bulk&bag),fluid milk products - fluid milk white only,0.017673774597754894,0.5062292358803987,2.2779820201893215,15,discount_on_consequent
+deli meats - meat: turkey bulk,fluid milk products - fluid milk white only,0.013371319624921617,0.5058968732857927,2.2764864210397007,15,discount_on_consequent
+dry noodles/pasta - noodles dry,fluid milk products - fluid milk white only,0.010120012033825197,0.5046087113681547,2.2706898184741284,15,discount_on_consequent
+lunchmeat - bologna,fluid milk products - fluid milk white only,0.011508251506946635,0.5022939408321468,2.2602735775932175,15,discount_on_consequent
+pork - enhanced,fluid milk products - fluid milk white only,0.01125815092301614,0.5016960103375868,2.257582948883159,15,discount_on_consequent
+soup - rts soup: chunky/homestyle et,fluid milk products - fluid milk white only,0.012062822366966425,0.5015069318866787,2.2567321143579173,15,discount_on_consequent
+lunchmeat - poultry,fluid milk products - fluid milk white only,0.011399512122629029,0.5002385875616351,2.251024689019604,15,discount_on_consequent
+fluid milk products - refrigerated coffee creamers,fluid milk products - fluid milk white only,0.010384611202331372,0.4939655172413793,2.222796486481926,20,discount_on_consequent
+cheese - shredded cheese,fluid milk products - fluid milk white only,0.0374860904204227,0.49163339037839887,2.212302143828186,15,discount_on_consequent
+chicken - chicken breast boneless,fluid milk products - fluid milk white only,0.011102291138827571,0.4895317244685951,2.2028448529100673,20,discount_on_consequent
+beef - primal,fluid milk products - fluid milk white only,0.02193273381686113,0.48598506144084813,2.1868852163734163,15,discount_on_consequent
+baked sweet goods - sweet goods - full size,fluid milk products - fluid milk white only,0.01234192012004828,0.4849045855881515,2.182023180775233,20,discount_on_consequent
+cheese - cream cheese,fluid milk products - fluid milk white only,0.014828427374777537,0.4841993135282282,2.1788495255258415,20,discount_on_consequent
+berries - strawberries,fluid milk products - fluid milk white only,0.012758754426599104,0.48087431693989074,2.16388736627352,20,discount_on_consequent
+sugars/sweetners - sugar,fluid milk products - fluid milk white only,0.015169144112306037,0.48020654044750427,2.160882437408604,20,discount_on_consequent
+milk by-products - sour creams,fluid milk products - fluid milk white only,0.01506765402027627,0.47319294251565164,2.1293219330892286,20,discount_on_consequent
+paper towels - paper towels & holders,fluid milk products - fluid milk white only,0.017376553613953436,0.4731076680153952,2.1289382061833204,20,discount_on_consequent
+baked bread/buns/rolls - hot dog buns,fluid milk products - fluid milk white only,0.01378815393147244,0.47242921013412814,2.1258852121137575,20,discount_on_consequent
+beef - choice beef,fluid milk products - fluid milk white only,0.015368499650221646,0.46793952102416947,2.105682050494815,20,discount_on_consequent
+bag snacks - pretzels,fluid milk products - fluid milk white only,0.010866689139472759,0.46610696517412936,2.0974357285096294,20,discount_on_consequent
+sald drsng/sndwch sprd - semi-solid salad dressing may,fluid milk products - fluid milk white only,0.011906962582777856,0.46477079796264853,2.0914231068197218,20,discount_on_consequent
+vegetables salad - head lettuce,fluid milk products - fluid milk white only,0.011885214705914336,0.46457920090677246,2.090560938818603,20,discount_on_consequent
+frozen pizza - snacks/appetizers,fluid milk products - fluid milk white only,0.015006035035829627,0.46428170909498706,2.0892222547791044,20,discount_on_consequent

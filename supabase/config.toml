@@ -1,0 +1,4 @@
+project_id = "paccodyqsgcawmiwsgof"
+
+[functions.estimate-metrics]
+verify_jwt = false
